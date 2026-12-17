@@ -1,0 +1,4657 @@
+[
+  {
+    "test_id": "gd_en_01",
+    "language": "en",
+    "scenario": "appointment_booking",
+    "reference_transcript": "Book a dental checkup for tomorrow at 10 AM",
+    "expected_extracted_fields": {
+      "intent": "book_appointment",
+      "service": "dental checkup",
+      "time": "10:00"
+    },
+    "required_fields": [
+      "intent",
+      "service",
+      "time"
+    ],
+    "expected_task_outcome": "appointment_booked",
+    "expected_conversation_state": "confirmed",
+    "v1_trace": {
+      "call_id": "gd_en_01_v1",
+      "session_id": "sess_gd_en_01_v1",
+      "timestamp": "2026-12-10T09:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_en_01_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T09:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "appointment_booking"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T09:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T09:00:00.820000+00:00",
+          "duration_ms": 420.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Book a dental checkup for tomorrow at 10 AM",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "service": "dental checkup",
+              "time": "10:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T09:00:00.870000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Book a dental checkup for tomorrow at 10 AM",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 290.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T09:00:02.020000+00:00",
+          "duration_ms": 1150.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Book a dental checkup for tomorrow at 10 AM",
+          "output_text": "[en] Processed appointment_booking",
+          "metadata": {
+            "ttft_ms": 290.0,
+            "task_outcome": "appointment_booked",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "service": "dental checkup",
+              "time": "10:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T09:00:02.050000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed appointment_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T09:00:02.570000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed appointment_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T09:00:03.070000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Book a dental checkup for tomorrow at 10 AM",
+      "expected_fields": {
+        "intent": "book_appointment",
+        "service": "dental checkup",
+        "time": "10:00"
+      },
+      "required_fields": [
+        "intent",
+        "service",
+        "time"
+      ],
+      "expected_outcome": "appointment_booked",
+      "expected_state": "confirmed",
+      "scenario": "appointment_booking",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_en_01_v2",
+      "session_id": "sess_gd_en_01_v2",
+      "timestamp": "2026-12-11T09:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_en_01_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T09:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "appointment_booking"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T09:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T09:00:00.660000+00:00",
+          "duration_ms": 260.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Book a dental checkup for tomorrow at 10 AM",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "service": "dental checkup",
+              "time": "10:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T09:00:00.710000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Book a dental checkup for tomorrow at 10 AM",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 145.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T09:00:01.330000+00:00",
+          "duration_ms": 620.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Book a dental checkup for tomorrow at 10 AM",
+          "output_text": "[en] Completed appointment_booking",
+          "metadata": {
+            "ttft_ms": 145.0,
+            "task_outcome": "appointment_booked",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "service": "dental checkup",
+              "time": "10:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T09:00:01.360000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed appointment_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T09:00:01.720000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed appointment_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_01_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T09:00:02.220000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Book a dental checkup for tomorrow at 10 AM",
+      "expected_fields": {
+        "intent": "book_appointment",
+        "service": "dental checkup",
+        "time": "10:00"
+      },
+      "required_fields": [
+        "intent",
+        "service",
+        "time"
+      ],
+      "expected_outcome": "appointment_booked",
+      "expected_state": "confirmed",
+      "scenario": "appointment_booking",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_en_02",
+    "language": "en",
+    "scenario": "order_status",
+    "reference_transcript": "Where is my order number 84920",
+    "expected_extracted_fields": {
+      "intent": "order_status",
+      "order_id": "84920"
+    },
+    "required_fields": [
+      "intent",
+      "order_id"
+    ],
+    "expected_task_outcome": "status_provided",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_en_02_v1",
+      "session_id": "sess_gd_en_02_v1",
+      "timestamp": "2026-12-10T10:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_en_02_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T10:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "order_status"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T10:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T10:00:00.960000+00:00",
+          "duration_ms": 560.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "um Where is my order number 84920uh",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "order_status",
+              "order_id": "84920"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T10:00:01.010000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um Where is my order number 84920uh",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 360.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T10:00:02.440000+00:00",
+          "duration_ms": 1430.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um Where is my order number 84920uh",
+          "output_text": "[en] Processed order_status",
+          "metadata": {
+            "ttft_ms": 360.0,
+            "task_outcome": "status_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "order_status",
+              "order_id": "84920"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T10:00:02.470000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed order_status",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T10:00:02.990000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed order_status",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T10:00:03.490000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Where is my order number 84920",
+      "expected_fields": {
+        "intent": "order_status",
+        "order_id": "84920"
+      },
+      "required_fields": [
+        "intent",
+        "order_id"
+      ],
+      "expected_outcome": "status_provided",
+      "expected_state": "closed",
+      "scenario": "order_status",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_en_02_v2",
+      "session_id": "sess_gd_en_02_v2",
+      "timestamp": "2026-12-11T10:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_en_02_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T10:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "order_status"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T10:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T10:00:00.720000+00:00",
+          "duration_ms": 320.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Where is my order number 84920",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "order_status",
+              "order_id": "84920"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T10:00:00.770000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Where is my order number 84920",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 180.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T10:00:01.500000+00:00",
+          "duration_ms": 730.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Where is my order number 84920",
+          "output_text": "[en] Completed order_status",
+          "metadata": {
+            "ttft_ms": 180.0,
+            "task_outcome": "status_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "order_status",
+              "order_id": "84920"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T10:00:01.530000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed order_status",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T10:00:01.890000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed order_status",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_02_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T10:00:02.390000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Where is my order number 84920",
+      "expected_fields": {
+        "intent": "order_status",
+        "order_id": "84920"
+      },
+      "required_fields": [
+        "intent",
+        "order_id"
+      ],
+      "expected_outcome": "status_provided",
+      "expected_state": "closed",
+      "scenario": "order_status",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_en_03",
+    "language": "en",
+    "scenario": "billing_dispute",
+    "reference_transcript": "I was charged twice for my monthly internet plan",
+    "expected_extracted_fields": {
+      "intent": "billing_dispute",
+      "issue": "double_charge"
+    },
+    "required_fields": [
+      "intent",
+      "issue"
+    ],
+    "expected_task_outcome": "ticket_created",
+    "expected_conversation_state": "escalated",
+    "v1_trace": {
+      "call_id": "gd_en_03_v1",
+      "session_id": "sess_gd_en_03_v1",
+      "timestamp": "2026-12-10T11:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_en_03_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T11:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "billing_dispute"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T11:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T11:00:01.100000+00:00",
+          "duration_ms": 700.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "I was charged twice for my monthly internet plan",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "billing_dispute"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T11:00:01.150000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "I was charged twice for my monthly internet plan",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 430.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T11:00:02.860000+00:00",
+          "duration_ms": 1710.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "I was charged twice for my monthly internet plan",
+          "output_text": "[en] Processed billing_dispute",
+          "metadata": {
+            "ttft_ms": 430.0,
+            "task_outcome": "ticket_created",
+            "conversation_state": "escalated",
+            "extracted_fields": {
+              "intent": "billing_dispute"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T11:00:02.890000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed billing_dispute",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T11:00:03.410000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed billing_dispute",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T11:00:03.910000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "I was charged twice for my monthly internet plan",
+      "expected_fields": {
+        "intent": "billing_dispute",
+        "issue": "double_charge"
+      },
+      "required_fields": [
+        "intent",
+        "issue"
+      ],
+      "expected_outcome": "ticket_created",
+      "expected_state": "escalated",
+      "scenario": "billing_dispute",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_en_03_v2",
+      "session_id": "sess_gd_en_03_v2",
+      "timestamp": "2026-12-11T11:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_en_03_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T11:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "billing_dispute"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T11:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T11:00:00.780000+00:00",
+          "duration_ms": 380.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "I was charged twice for my monthly internet plan",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "billing_dispute",
+              "issue": "double_charge"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T11:00:00.830000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "I was charged twice for my monthly internet plan",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 215.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T11:00:01.670000+00:00",
+          "duration_ms": 840.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "I was charged twice for my monthly internet plan",
+          "output_text": "[en] Completed billing_dispute",
+          "metadata": {
+            "ttft_ms": 215.0,
+            "task_outcome": "ticket_created",
+            "conversation_state": "escalated",
+            "extracted_fields": {
+              "intent": "billing_dispute",
+              "issue": "double_charge"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T11:00:01.700000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed billing_dispute",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T11:00:02.060000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed billing_dispute",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_03_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T11:00:02.560000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "I was charged twice for my monthly internet plan",
+      "expected_fields": {
+        "intent": "billing_dispute",
+        "issue": "double_charge"
+      },
+      "required_fields": [
+        "intent",
+        "issue"
+      ],
+      "expected_outcome": "ticket_created",
+      "expected_state": "escalated",
+      "scenario": "billing_dispute",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_en_04",
+    "language": "en",
+    "scenario": "flight_rebooking",
+    "reference_transcript": "Move my Pune to Delhi flight to Friday evening",
+    "expected_extracted_fields": {
+      "intent": "rebook_flight",
+      "origin": "Pune",
+      "destination": "Delhi"
+    },
+    "required_fields": [
+      "intent",
+      "origin",
+      "destination"
+    ],
+    "expected_task_outcome": "flight_rebooked",
+    "expected_conversation_state": "confirmed",
+    "v1_trace": {
+      "call_id": "gd_en_04_v1",
+      "session_id": "sess_gd_en_04_v1",
+      "timestamp": "2026-12-10T12:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_en_04_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T12:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "flight_rebooking"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T12:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T12:00:00.820000+00:00",
+          "duration_ms": 420.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Move my Pune to Delhi flight to Friday evening",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "rebook_flight",
+              "origin": "Pune",
+              "destination": "Delhi"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T12:00:00.870000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Move my Pune to Delhi flight to Friday evening",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 500.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T12:00:02.860000+00:00",
+          "duration_ms": 1990.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Move my Pune to Delhi flight to Friday evening",
+          "output_text": "[en] Processed flight_rebooking",
+          "metadata": {
+            "ttft_ms": 500.0,
+            "task_outcome": "failed",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "rebook_flight",
+              "origin": "Pune",
+              "destination": "Delhi"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T12:00:02.890000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed flight_rebooking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T12:00:03.410000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Processed flight_rebooking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T12:00:03.910000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Move my Pune to Delhi flight to Friday evening",
+      "expected_fields": {
+        "intent": "rebook_flight",
+        "origin": "Pune",
+        "destination": "Delhi"
+      },
+      "required_fields": [
+        "intent",
+        "origin",
+        "destination"
+      ],
+      "expected_outcome": "flight_rebooked",
+      "expected_state": "confirmed",
+      "scenario": "flight_rebooking",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_en_04_v2",
+      "session_id": "sess_gd_en_04_v2",
+      "timestamp": "2026-12-11T12:00:00+00:00",
+      "conversation_language": "en",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_en_04_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T12:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "flight_rebooking"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T12:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T12:00:00.660000+00:00",
+          "duration_ms": 260.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Move my Pune to Delhi flight to Friday evening",
+          "metadata": {
+            "language": "en",
+            "extracted_fields": {
+              "intent": "rebook_flight",
+              "origin": "Pune",
+              "destination": "Delhi"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T12:00:00.710000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Move my Pune to Delhi flight to Friday evening",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 145.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T12:00:01.330000+00:00",
+          "duration_ms": 620.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Move my Pune to Delhi flight to Friday evening",
+          "output_text": "[en] Completed flight_rebooking",
+          "metadata": {
+            "ttft_ms": 145.0,
+            "task_outcome": "flight_rebooked",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "rebook_flight",
+              "origin": "Pune",
+              "destination": "Delhi"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T12:00:01.360000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed flight_rebooking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T12:00:01.720000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[en] Completed flight_rebooking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_en_04_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T12:00:02.220000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Move my Pune to Delhi flight to Friday evening",
+      "expected_fields": {
+        "intent": "rebook_flight",
+        "origin": "Pune",
+        "destination": "Delhi"
+      },
+      "required_fields": [
+        "intent",
+        "origin",
+        "destination"
+      ],
+      "expected_outcome": "flight_rebooked",
+      "expected_state": "confirmed",
+      "scenario": "flight_rebooking",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hi_01",
+    "language": "hi",
+    "scenario": "water_complaint",
+    "reference_transcript": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+    "expected_extracted_fields": {
+      "intent": "water_complaint",
+      "issue": "no_water"
+    },
+    "required_fields": [
+      "intent",
+      "issue"
+    ],
+    "expected_task_outcome": "complaint_registered",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_hi_01_v1",
+      "session_id": "sess_gd_hi_01_v1",
+      "timestamp": "2026-12-10T13:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hi_01_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T13:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "water_complaint"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T13:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T13:00:00.960000+00:00",
+          "duration_ms": 560.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "issue": "no_water"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T13:00:01.010000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 290.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T13:00:02.160000+00:00",
+          "duration_ms": 1150.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+          "output_text": "[hi] Processed water_complaint",
+          "metadata": {
+            "ttft_ms": 290.0,
+            "task_outcome": "complaint_registered",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "issue": "no_water"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T13:00:02.190000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed water_complaint",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T13:00:02.710000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed water_complaint",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T13:00:03.210000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+      "expected_fields": {
+        "intent": "water_complaint",
+        "issue": "no_water"
+      },
+      "required_fields": [
+        "intent",
+        "issue"
+      ],
+      "expected_outcome": "complaint_registered",
+      "expected_state": "closed",
+      "scenario": "water_complaint",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hi_01_v2",
+      "session_id": "sess_gd_hi_01_v2",
+      "timestamp": "2026-12-11T13:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hi_01_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T13:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "water_complaint"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T13:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T13:00:00.720000+00:00",
+          "duration_ms": 320.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "issue": "no_water"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T13:00:00.770000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 180.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T13:00:01.500000+00:00",
+          "duration_ms": 730.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+          "output_text": "[hi] Completed water_complaint",
+          "metadata": {
+            "ttft_ms": 180.0,
+            "task_outcome": "complaint_registered",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "issue": "no_water"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T13:00:01.530000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed water_complaint",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T13:00:01.890000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed water_complaint",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_01_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T13:00:02.390000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "मेरे वार्ड में सुबह से पानी नहीं आ रहा है",
+      "expected_fields": {
+        "intent": "water_complaint",
+        "issue": "no_water"
+      },
+      "required_fields": [
+        "intent",
+        "issue"
+      ],
+      "expected_outcome": "complaint_registered",
+      "expected_state": "closed",
+      "scenario": "water_complaint",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hi_02",
+    "language": "hi",
+    "scenario": "clinic_booking",
+    "reference_transcript": "कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करें",
+    "expected_extracted_fields": {
+      "intent": "book_appointment",
+      "doctor": "शर्मा",
+      "time": "17:00"
+    },
+    "required_fields": [
+      "intent",
+      "doctor"
+    ],
+    "expected_task_outcome": "appointment_booked",
+    "expected_conversation_state": "confirmed",
+    "v1_trace": {
+      "call_id": "gd_hi_02_v1",
+      "session_id": "sess_gd_hi_02_v1",
+      "timestamp": "2026-12-10T14:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hi_02_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T14:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "clinic_booking"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T14:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T14:00:01.100000+00:00",
+          "duration_ms": 700.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "um कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करेंuh",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "doctor": "शर्मा",
+              "time": "17:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T14:00:01.150000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करेंuh",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 360.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T14:00:02.580000+00:00",
+          "duration_ms": 1430.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करेंuh",
+          "output_text": "[hi] Processed clinic_booking",
+          "metadata": {
+            "ttft_ms": 360.0,
+            "task_outcome": "appointment_booked",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "doctor": "शर्मा",
+              "time": "17:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T14:00:02.610000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed clinic_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T14:00:03.130000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed clinic_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T14:00:03.630000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करें",
+      "expected_fields": {
+        "intent": "book_appointment",
+        "doctor": "शर्मा",
+        "time": "17:00"
+      },
+      "required_fields": [
+        "intent",
+        "doctor"
+      ],
+      "expected_outcome": "appointment_booked",
+      "expected_state": "confirmed",
+      "scenario": "clinic_booking",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hi_02_v2",
+      "session_id": "sess_gd_hi_02_v2",
+      "timestamp": "2026-12-11T14:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hi_02_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T14:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "clinic_booking"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T14:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T14:00:00.780000+00:00",
+          "duration_ms": 380.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करें",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "doctor": "शर्मा",
+              "time": "17:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T14:00:00.830000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करें",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 215.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T14:00:01.670000+00:00",
+          "duration_ms": 840.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करें",
+          "output_text": "[hi] Completed clinic_booking",
+          "metadata": {
+            "ttft_ms": 215.0,
+            "task_outcome": "appointment_booked",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "book_appointment",
+              "doctor": "शर्मा",
+              "time": "17:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T14:00:01.700000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed clinic_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T14:00:02.060000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed clinic_booking",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_02_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T14:00:02.560000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "कल शाम पांच बजे डॉक्टर शर्मा का अपॉइंटमेंट बुक करें",
+      "expected_fields": {
+        "intent": "book_appointment",
+        "doctor": "शर्मा",
+        "time": "17:00"
+      },
+      "required_fields": [
+        "intent",
+        "doctor"
+      ],
+      "expected_outcome": "appointment_booked",
+      "expected_state": "confirmed",
+      "scenario": "clinic_booking",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hi_03",
+    "language": "hi",
+    "scenario": "kyc_verification",
+    "reference_transcript": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+    "expected_extracted_fields": {
+      "intent": "kyc_status",
+      "status": "pending"
+    },
+    "required_fields": [
+      "intent"
+    ],
+    "expected_task_outcome": "status_provided",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_hi_03_v1",
+      "session_id": "sess_gd_hi_03_v1",
+      "timestamp": "2026-12-10T15:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hi_03_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T15:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "kyc_verification"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T15:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T15:00:00.820000+00:00",
+          "duration_ms": 420.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "kyc_status",
+              "status": "pending"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T15:00:00.870000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 430.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T15:00:02.580000+00:00",
+          "duration_ms": 1710.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+          "output_text": "[hi] Processed kyc_verification",
+          "metadata": {
+            "ttft_ms": 430.0,
+            "task_outcome": "status_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "kyc_status",
+              "status": "pending"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T15:00:02.610000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed kyc_verification",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T15:00:03.130000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed kyc_verification",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T15:00:03.630000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+      "expected_fields": {
+        "intent": "kyc_status",
+        "status": "pending"
+      },
+      "required_fields": [
+        "intent"
+      ],
+      "expected_outcome": "status_provided",
+      "expected_state": "closed",
+      "scenario": "kyc_verification",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hi_03_v2",
+      "session_id": "sess_gd_hi_03_v2",
+      "timestamp": "2026-12-11T15:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hi_03_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T15:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "kyc_verification"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T15:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T15:00:00.660000+00:00",
+          "duration_ms": 260.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "kyc_status",
+              "status": "pending"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T15:00:00.710000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 145.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T15:00:01.330000+00:00",
+          "duration_ms": 620.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+          "output_text": "[hi] Completed kyc_verification",
+          "metadata": {
+            "ttft_ms": 145.0,
+            "task_outcome": "status_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "kyc_status",
+              "status": "pending"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T15:00:01.360000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed kyc_verification",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T15:00:01.720000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed kyc_verification",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_03_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T15:00:02.220000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "मेरा केवाईसी अपडेट अभी तक पूरा नहीं हुआ है",
+      "expected_fields": {
+        "intent": "kyc_status",
+        "status": "pending"
+      },
+      "required_fields": [
+        "intent"
+      ],
+      "expected_outcome": "status_provided",
+      "expected_state": "closed",
+      "scenario": "kyc_verification",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hi_04",
+    "language": "hi",
+    "scenario": "electricity_outage",
+    "reference_transcript": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+    "expected_extracted_fields": {
+      "intent": "billing_dispute",
+      "utility": "electricity"
+    },
+    "required_fields": [
+      "intent",
+      "utility"
+    ],
+    "expected_task_outcome": "ticket_created",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_hi_04_v1",
+      "session_id": "sess_gd_hi_04_v1",
+      "timestamp": "2026-12-10T16:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hi_04_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T16:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "electricity_outage"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T16:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T16:00:00.960000+00:00",
+          "duration_ms": 560.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "billing_dispute"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T16:00:01.010000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 500.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T16:00:03+00:00",
+          "duration_ms": 1990.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+          "output_text": "[hi] Processed electricity_outage",
+          "metadata": {
+            "ttft_ms": 500.0,
+            "task_outcome": "ticket_created",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "billing_dispute"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T16:00:03.030000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed electricity_outage",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T16:00:03.550000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Processed electricity_outage",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T16:00:04.050000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+      "expected_fields": {
+        "intent": "billing_dispute",
+        "utility": "electricity"
+      },
+      "required_fields": [
+        "intent",
+        "utility"
+      ],
+      "expected_outcome": "ticket_created",
+      "expected_state": "closed",
+      "scenario": "electricity_outage",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hi_04_v2",
+      "session_id": "sess_gd_hi_04_v2",
+      "timestamp": "2026-12-11T16:00:00+00:00",
+      "conversation_language": "hi",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hi_04_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T16:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "electricity_outage"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T16:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T16:00:00.720000+00:00",
+          "duration_ms": 320.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+          "metadata": {
+            "language": "hi",
+            "extracted_fields": {
+              "intent": "billing_dispute",
+              "utility": "electricity"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T16:00:00.770000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 180.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T16:00:01.500000+00:00",
+          "duration_ms": 730.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+          "output_text": "[hi] Completed electricity_outage",
+          "metadata": {
+            "ttft_ms": 180.0,
+            "task_outcome": "ticket_created",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "billing_dispute",
+              "utility": "electricity"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T16:00:01.530000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed electricity_outage",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T16:00:01.890000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hi] Completed electricity_outage",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hi_04_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T16:00:02.390000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "बिजली का बिल दो बार कट गया है कृपया जांच करें",
+      "expected_fields": {
+        "intent": "billing_dispute",
+        "utility": "electricity"
+      },
+      "required_fields": [
+        "intent",
+        "utility"
+      ],
+      "expected_outcome": "ticket_created",
+      "expected_state": "closed",
+      "scenario": "electricity_outage",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_mr_01",
+    "language": "mr",
+    "scenario": "municipal_water",
+    "reference_transcript": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+    "expected_extracted_fields": {
+      "intent": "water_complaint",
+      "area": "कोथरूड"
+    },
+    "required_fields": [
+      "intent",
+      "area"
+    ],
+    "expected_task_outcome": "complaint_registered",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_mr_01_v1",
+      "session_id": "sess_gd_mr_01_v1",
+      "timestamp": "2026-12-10T17:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_mr_01_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T17:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "municipal_water"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T17:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T17:00:01.100000+00:00",
+          "duration_ms": 700.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "area": "कोथरूड"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T17:00:01.150000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 290.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T17:00:02.300000+00:00",
+          "duration_ms": 1150.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+          "output_text": "[mr] Processed municipal_water",
+          "metadata": {
+            "ttft_ms": 290.0,
+            "task_outcome": "complaint_registered",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "area": "कोथरूड"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T17:00:02.330000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed municipal_water",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T17:00:02.850000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed municipal_water",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T17:00:03.350000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+      "expected_fields": {
+        "intent": "water_complaint",
+        "area": "कोथरूड"
+      },
+      "required_fields": [
+        "intent",
+        "area"
+      ],
+      "expected_outcome": "complaint_registered",
+      "expected_state": "closed",
+      "scenario": "municipal_water",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_mr_01_v2",
+      "session_id": "sess_gd_mr_01_v2",
+      "timestamp": "2026-12-11T17:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_mr_01_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T17:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "municipal_water"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T17:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T17:00:00.780000+00:00",
+          "duration_ms": 380.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "area": "कोथरूड"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T17:00:00.830000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 215.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T17:00:01.670000+00:00",
+          "duration_ms": 840.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+          "output_text": "[mr] Completed municipal_water",
+          "metadata": {
+            "ttft_ms": 215.0,
+            "task_outcome": "complaint_registered",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "water_complaint",
+              "area": "कोथरूड"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T17:00:01.700000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed municipal_water",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T17:00:02.060000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed municipal_water",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_01_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T17:00:02.560000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "कोथरूड भागात आज सकाळपासून पाणीपुरवठा बंद आहे",
+      "expected_fields": {
+        "intent": "water_complaint",
+        "area": "कोथरूड"
+      },
+      "required_fields": [
+        "intent",
+        "area"
+      ],
+      "expected_outcome": "complaint_registered",
+      "expected_state": "closed",
+      "scenario": "municipal_water",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_mr_02",
+    "language": "mr",
+    "scenario": "bus_pass_renewal",
+    "reference_transcript": "माझा मासिक बस पास नूतनीकरण करायचा आहे",
+    "expected_extracted_fields": {
+      "intent": "pass_renewal",
+      "pass_type": "monthly_bus"
+    },
+    "required_fields": [
+      "intent",
+      "pass_type"
+    ],
+    "expected_task_outcome": "renewal_initiated",
+    "expected_conversation_state": "confirmed",
+    "v1_trace": {
+      "call_id": "gd_mr_02_v1",
+      "session_id": "sess_gd_mr_02_v1",
+      "timestamp": "2026-12-10T18:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_mr_02_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T18:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "bus_pass_renewal"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T18:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T18:00:00.820000+00:00",
+          "duration_ms": 420.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "um माझा मासिक बस पास नूतनीकरण करायचा आहेuh",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "pass_renewal",
+              "pass_type": "monthly_bus"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T18:00:00.870000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um माझा मासिक बस पास नूतनीकरण करायचा आहेuh",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 360.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T18:00:02.300000+00:00",
+          "duration_ms": 1430.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um माझा मासिक बस पास नूतनीकरण करायचा आहेuh",
+          "output_text": "[mr] Processed bus_pass_renewal",
+          "metadata": {
+            "ttft_ms": 360.0,
+            "task_outcome": "failed",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "pass_renewal",
+              "pass_type": "monthly_bus"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T18:00:02.330000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed bus_pass_renewal",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T18:00:02.850000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed bus_pass_renewal",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T18:00:03.350000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "माझा मासिक बस पास नूतनीकरण करायचा आहे",
+      "expected_fields": {
+        "intent": "pass_renewal",
+        "pass_type": "monthly_bus"
+      },
+      "required_fields": [
+        "intent",
+        "pass_type"
+      ],
+      "expected_outcome": "renewal_initiated",
+      "expected_state": "confirmed",
+      "scenario": "bus_pass_renewal",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_mr_02_v2",
+      "session_id": "sess_gd_mr_02_v2",
+      "timestamp": "2026-12-11T18:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_mr_02_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T18:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "bus_pass_renewal"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T18:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T18:00:00.660000+00:00",
+          "duration_ms": 260.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "माझा मासिक बस पास नूतनीकरण करायचा आहे",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "pass_renewal",
+              "pass_type": "monthly_bus"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T18:00:00.710000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "माझा मासिक बस पास नूतनीकरण करायचा आहे",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 145.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T18:00:01.330000+00:00",
+          "duration_ms": 620.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "माझा मासिक बस पास नूतनीकरण करायचा आहे",
+          "output_text": "[mr] Completed bus_pass_renewal",
+          "metadata": {
+            "ttft_ms": 145.0,
+            "task_outcome": "renewal_initiated",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "pass_renewal",
+              "pass_type": "monthly_bus"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T18:00:01.360000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed bus_pass_renewal",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T18:00:01.720000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed bus_pass_renewal",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_02_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T18:00:02.220000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "माझा मासिक बस पास नूतनीकरण करायचा आहे",
+      "expected_fields": {
+        "intent": "pass_renewal",
+        "pass_type": "monthly_bus"
+      },
+      "required_fields": [
+        "intent",
+        "pass_type"
+      ],
+      "expected_outcome": "renewal_initiated",
+      "expected_state": "confirmed",
+      "scenario": "bus_pass_renewal",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_mr_03",
+    "language": "mr",
+    "scenario": "lab_report",
+    "reference_transcript": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+    "expected_extracted_fields": {
+      "intent": "lab_report_status",
+      "test": "blood"
+    },
+    "required_fields": [
+      "intent"
+    ],
+    "expected_task_outcome": "status_provided",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_mr_03_v1",
+      "session_id": "sess_gd_mr_03_v1",
+      "timestamp": "2026-12-10T19:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_mr_03_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T19:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "lab_report"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T19:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T19:00:00.960000+00:00",
+          "duration_ms": 560.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "lab_report_status",
+              "test": "blood"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T19:00:01.010000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 430.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T19:00:02.720000+00:00",
+          "duration_ms": 1710.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+          "output_text": "[mr] Processed lab_report",
+          "metadata": {
+            "ttft_ms": 430.0,
+            "task_outcome": "status_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "lab_report_status",
+              "test": "blood"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T19:00:02.750000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed lab_report",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T19:00:03.270000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed lab_report",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T19:00:03.770000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+      "expected_fields": {
+        "intent": "lab_report_status",
+        "test": "blood"
+      },
+      "required_fields": [
+        "intent"
+      ],
+      "expected_outcome": "status_provided",
+      "expected_state": "closed",
+      "scenario": "lab_report",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_mr_03_v2",
+      "session_id": "sess_gd_mr_03_v2",
+      "timestamp": "2026-12-11T19:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_mr_03_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T19:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "lab_report"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T19:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T19:00:00.720000+00:00",
+          "duration_ms": 320.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "lab_report_status",
+              "test": "blood"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T19:00:00.770000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 180.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T19:00:01.500000+00:00",
+          "duration_ms": 730.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+          "output_text": "[mr] Completed lab_report",
+          "metadata": {
+            "ttft_ms": 180.0,
+            "task_outcome": "status_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "lab_report_status",
+              "test": "blood"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T19:00:01.530000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed lab_report",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T19:00:01.890000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed lab_report",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_03_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T19:00:02.390000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "माझ्या रक्त तपासणीचा अहवाल कधी मिळेल",
+      "expected_fields": {
+        "intent": "lab_report_status",
+        "test": "blood"
+      },
+      "required_fields": [
+        "intent"
+      ],
+      "expected_outcome": "status_provided",
+      "expected_state": "closed",
+      "scenario": "lab_report",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_mr_04",
+    "language": "mr",
+    "scenario": "property_tax",
+    "reference_transcript": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+    "expected_extracted_fields": {
+      "intent": "tax_payment_help",
+      "city": "पुणे"
+    },
+    "required_fields": [
+      "intent",
+      "city"
+    ],
+    "expected_task_outcome": "guidance_provided",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_mr_04_v1",
+      "session_id": "sess_gd_mr_04_v1",
+      "timestamp": "2026-12-10T20:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_mr_04_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T20:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "property_tax"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T20:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T20:00:01.100000+00:00",
+          "duration_ms": 700.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "tax_payment_help",
+              "city": "पुणे"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T20:00:01.150000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 500.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T20:00:03.140000+00:00",
+          "duration_ms": 1990.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+          "output_text": "[mr] Processed property_tax",
+          "metadata": {
+            "ttft_ms": 500.0,
+            "task_outcome": "guidance_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "tax_payment_help",
+              "city": "पुणे"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T20:00:03.170000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed property_tax",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T20:00:03.690000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Processed property_tax",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T20:00:04.190000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+      "expected_fields": {
+        "intent": "tax_payment_help",
+        "city": "पुणे"
+      },
+      "required_fields": [
+        "intent",
+        "city"
+      ],
+      "expected_outcome": "guidance_provided",
+      "expected_state": "closed",
+      "scenario": "property_tax",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_mr_04_v2",
+      "session_id": "sess_gd_mr_04_v2",
+      "timestamp": "2026-12-11T20:00:00+00:00",
+      "conversation_language": "mr",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_mr_04_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T20:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "property_tax"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T20:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T20:00:00.780000+00:00",
+          "duration_ms": 380.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+          "metadata": {
+            "language": "mr",
+            "extracted_fields": {
+              "intent": "tax_payment_help",
+              "city": "पुणे"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T20:00:00.830000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 215.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T20:00:01.670000+00:00",
+          "duration_ms": 840.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+          "output_text": "[mr] Completed property_tax",
+          "metadata": {
+            "ttft_ms": 215.0,
+            "task_outcome": "guidance_provided",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "tax_payment_help",
+              "city": "पुणे"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T20:00:01.700000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed property_tax",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T20:00:02.060000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[mr] Completed property_tax",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_mr_04_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T20:00:02.560000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "पुणे महापालिकेचा मालमत्ता कर ऑनलाइन कसा भरायचा",
+      "expected_fields": {
+        "intent": "tax_payment_help",
+        "city": "पुणे"
+      },
+      "required_fields": [
+        "intent",
+        "city"
+      ],
+      "expected_outcome": "guidance_provided",
+      "expected_state": "closed",
+      "scenario": "property_tax",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hl_01",
+    "language": "hinglish",
+    "scenario": "delivery_reschedule",
+    "reference_transcript": "Mera parcel kal morning ten AM ko reschedule kar do",
+    "expected_extracted_fields": {
+      "intent": "reschedule_delivery",
+      "slot": "10:00"
+    },
+    "required_fields": [
+      "intent",
+      "slot"
+    ],
+    "expected_task_outcome": "delivery_rescheduled",
+    "expected_conversation_state": "confirmed",
+    "v1_trace": {
+      "call_id": "gd_hl_01_v1",
+      "session_id": "sess_gd_hl_01_v1",
+      "timestamp": "2026-12-10T21:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hl_01_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T21:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "delivery_reschedule"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T21:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T21:00:00.820000+00:00",
+          "duration_ms": 420.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Mera parcel kal morning ten AM ko reschedule kar do",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "reschedule_delivery"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T21:00:00.870000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mera parcel kal morning ten AM ko reschedule kar do",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 290.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T21:00:02.020000+00:00",
+          "duration_ms": 1150.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mera parcel kal morning ten AM ko reschedule kar do",
+          "output_text": "[hinglish] Processed delivery_reschedule",
+          "metadata": {
+            "ttft_ms": 290.0,
+            "task_outcome": "delivery_rescheduled",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "reschedule_delivery"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T21:00:02.050000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed delivery_reschedule",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T21:00:02.570000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed delivery_reschedule",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T21:00:03.070000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Mera parcel kal morning ten AM ko reschedule kar do",
+      "expected_fields": {
+        "intent": "reschedule_delivery",
+        "slot": "10:00"
+      },
+      "required_fields": [
+        "intent",
+        "slot"
+      ],
+      "expected_outcome": "delivery_rescheduled",
+      "expected_state": "confirmed",
+      "scenario": "delivery_reschedule",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hl_01_v2",
+      "session_id": "sess_gd_hl_01_v2",
+      "timestamp": "2026-12-11T21:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hl_01_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T21:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "delivery_reschedule"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T21:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T21:00:00.660000+00:00",
+          "duration_ms": 260.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Mera parcel kal morning ten AM ko reschedule kar do",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "reschedule_delivery",
+              "slot": "10:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T21:00:00.710000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mera parcel kal morning ten AM ko reschedule kar do",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 145.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T21:00:01.330000+00:00",
+          "duration_ms": 620.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mera parcel kal morning ten AM ko reschedule kar do",
+          "output_text": "[hinglish] Completed delivery_reschedule",
+          "metadata": {
+            "ttft_ms": 145.0,
+            "task_outcome": "delivery_rescheduled",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "reschedule_delivery",
+              "slot": "10:00"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T21:00:01.360000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed delivery_reschedule",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T21:00:01.720000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed delivery_reschedule",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_01_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T21:00:02.220000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Mera parcel kal morning ten AM ko reschedule kar do",
+      "expected_fields": {
+        "intent": "reschedule_delivery",
+        "slot": "10:00"
+      },
+      "required_fields": [
+        "intent",
+        "slot"
+      ],
+      "expected_outcome": "delivery_rescheduled",
+      "expected_state": "confirmed",
+      "scenario": "delivery_reschedule",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hl_02",
+    "language": "hinglish",
+    "scenario": "upi_refund",
+    "reference_transcript": "UPI payment fail ho gaya par account se paisa kat gaya",
+    "expected_extracted_fields": {
+      "intent": "payment_refund",
+      "method": "UPI"
+    },
+    "required_fields": [
+      "intent",
+      "method"
+    ],
+    "expected_task_outcome": "refund_initiated",
+    "expected_conversation_state": "closed",
+    "v1_trace": {
+      "call_id": "gd_hl_02_v1",
+      "session_id": "sess_gd_hl_02_v1",
+      "timestamp": "2026-12-10T22:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hl_02_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T22:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "upi_refund"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T22:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T22:00:00.960000+00:00",
+          "duration_ms": 560.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "um UPI payment fail ho gaya par account se paisa kat gayauh",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "payment_refund",
+              "method": "UPI"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T22:00:01.010000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um UPI payment fail ho gaya par account se paisa kat gayauh",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 360.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T22:00:02.440000+00:00",
+          "duration_ms": 1430.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "um UPI payment fail ho gaya par account se paisa kat gayauh",
+          "output_text": "[hinglish] Processed upi_refund",
+          "metadata": {
+            "ttft_ms": 360.0,
+            "task_outcome": "refund_initiated",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "payment_refund",
+              "method": "UPI"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T22:00:02.470000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed upi_refund",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T22:00:02.990000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed upi_refund",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T22:00:03.490000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "UPI payment fail ho gaya par account se paisa kat gaya",
+      "expected_fields": {
+        "intent": "payment_refund",
+        "method": "UPI"
+      },
+      "required_fields": [
+        "intent",
+        "method"
+      ],
+      "expected_outcome": "refund_initiated",
+      "expected_state": "closed",
+      "scenario": "upi_refund",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hl_02_v2",
+      "session_id": "sess_gd_hl_02_v2",
+      "timestamp": "2026-12-11T22:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hl_02_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T22:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "upi_refund"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T22:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T22:00:00.720000+00:00",
+          "duration_ms": 320.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "UPI payment fail ho gaya par account se paisa kat gaya",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "payment_refund",
+              "method": "UPI"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T22:00:00.770000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "UPI payment fail ho gaya par account se paisa kat gaya",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 180.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T22:00:01.500000+00:00",
+          "duration_ms": 730.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "UPI payment fail ho gaya par account se paisa kat gaya",
+          "output_text": "[hinglish] Completed upi_refund",
+          "metadata": {
+            "ttft_ms": 180.0,
+            "task_outcome": "refund_initiated",
+            "conversation_state": "closed",
+            "extracted_fields": {
+              "intent": "payment_refund",
+              "method": "UPI"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T22:00:01.530000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed upi_refund",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T22:00:01.890000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed upi_refund",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_02_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T22:00:02.390000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "UPI payment fail ho gaya par account se paisa kat gaya",
+      "expected_fields": {
+        "intent": "payment_refund",
+        "method": "UPI"
+      },
+      "required_fields": [
+        "intent",
+        "method"
+      ],
+      "expected_outcome": "refund_initiated",
+      "expected_state": "closed",
+      "scenario": "upi_refund",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hl_03",
+    "language": "hinglish",
+    "scenario": "sim_porting",
+    "reference_transcript": "Mujhe apna prepaid number postpaid mein convert karna hai",
+    "expected_extracted_fields": {
+      "intent": "plan_migration",
+      "target": "postpaid"
+    },
+    "required_fields": [
+      "intent",
+      "target"
+    ],
+    "expected_task_outcome": "migration_started",
+    "expected_conversation_state": "confirmed",
+    "v1_trace": {
+      "call_id": "gd_hl_03_v1",
+      "session_id": "sess_gd_hl_03_v1",
+      "timestamp": "2026-12-10T23:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hl_03_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-10T23:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "sim_porting"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-10T23:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-10T23:00:01.100000+00:00",
+          "duration_ms": 700.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Mujhe apna prepaid number postpaid mein convert karna hai",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "plan_migration",
+              "target": "postpaid"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-10T23:00:01.150000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mujhe apna prepaid number postpaid mein convert karna hai",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 430.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-10T23:00:02.860000+00:00",
+          "duration_ms": 1710.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mujhe apna prepaid number postpaid mein convert karna hai",
+          "output_text": "[hinglish] Processed sim_porting",
+          "metadata": {
+            "ttft_ms": 430.0,
+            "task_outcome": "migration_started",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "plan_migration",
+              "target": "postpaid"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-10T23:00:02.890000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed sim_porting",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-10T23:00:03.410000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed sim_porting",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-10T23:00:03.910000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Mujhe apna prepaid number postpaid mein convert karna hai",
+      "expected_fields": {
+        "intent": "plan_migration",
+        "target": "postpaid"
+      },
+      "required_fields": [
+        "intent",
+        "target"
+      ],
+      "expected_outcome": "migration_started",
+      "expected_state": "confirmed",
+      "scenario": "sim_porting",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hl_03_v2",
+      "session_id": "sess_gd_hl_03_v2",
+      "timestamp": "2026-12-11T23:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hl_03_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T23:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "sim_porting"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T23:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T23:00:00.780000+00:00",
+          "duration_ms": 380.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "Mujhe apna prepaid number postpaid mein convert karna hai",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "plan_migration",
+              "target": "postpaid"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T23:00:00.830000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mujhe apna prepaid number postpaid mein convert karna hai",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 215.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T23:00:03.580000+00:00",
+          "duration_ms": 2750.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "Mujhe apna prepaid number postpaid mein convert karna hai",
+          "output_text": "[hinglish] Completed sim_porting",
+          "metadata": {
+            "ttft_ms": 215.0,
+            "task_outcome": "migration_started",
+            "conversation_state": "confirmed",
+            "extracted_fields": {
+              "intent": "plan_migration",
+              "target": "postpaid"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T23:00:03.610000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed sim_porting",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T23:00:03.970000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed sim_porting",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_03_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T23:00:04.470000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "Mujhe apna prepaid number postpaid mein convert karna hai",
+      "expected_fields": {
+        "intent": "plan_migration",
+        "target": "postpaid"
+      },
+      "required_fields": [
+        "intent",
+        "target"
+      ],
+      "expected_outcome": "migration_started",
+      "expected_state": "confirmed",
+      "scenario": "sim_porting",
+      "is_synthetic": true
+    }
+  },
+  {
+    "test_id": "gd_hl_04",
+    "language": "hinglish",
+    "scenario": "broadband_speed",
+    "reference_transcript": "WiFi speed bahut slow chal rahi hai router restart kiya",
+    "expected_extracted_fields": {
+      "intent": "tech_support",
+      "issue": "slow_speed"
+    },
+    "required_fields": [
+      "intent",
+      "issue"
+    ],
+    "expected_task_outcome": "ticket_created",
+    "expected_conversation_state": "escalated",
+    "v1_trace": {
+      "call_id": "gd_hl_04_v1",
+      "session_id": "sess_gd_hl_04_v1",
+      "timestamp": "2026-12-11T00:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.2.0",
+      "events": [
+        {
+          "event_id": "gd_hl_04_v1_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-11T00:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "broadband_speed"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v1_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-11T00:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v1_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-11T00:00:00.820000+00:00",
+          "duration_ms": 420.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "WiFi speed bahut slow chal rahi hai router restart kiya",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "tech_support",
+              "issue": "slow_speed"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v1_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-11T00:00:00.870000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "WiFi speed bahut slow chal rahi hai router restart kiya",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 500.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v1_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-11T00:00:02.860000+00:00",
+          "duration_ms": 1990.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "WiFi speed bahut slow chal rahi hai router restart kiya",
+          "output_text": "[hinglish] Processed broadband_speed",
+          "metadata": {
+            "ttft_ms": 500.0,
+            "task_outcome": "failed",
+            "conversation_state": "escalated",
+            "extracted_fields": {
+              "intent": "tech_support",
+              "issue": "slow_speed"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v1_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-11T00:00:02.890000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed broadband_speed",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v1_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-11T00:00:03.410000+00:00",
+          "duration_ms": 520.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Processed broadband_speed",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 190.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v1_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-11T00:00:03.910000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "WiFi speed bahut slow chal rahi hai router restart kiya",
+      "expected_fields": {
+        "intent": "tech_support",
+        "issue": "slow_speed"
+      },
+      "required_fields": [
+        "intent",
+        "issue"
+      ],
+      "expected_outcome": "ticket_created",
+      "expected_state": "escalated",
+      "scenario": "broadband_speed",
+      "is_synthetic": true
+    },
+    "v2_trace": {
+      "call_id": "gd_hl_04_v2",
+      "session_id": "sess_gd_hl_04_v2",
+      "timestamp": "2026-12-12T00:00:00+00:00",
+      "conversation_language": "hinglish",
+      "agent_version": "v1.3.0",
+      "events": [
+        {
+          "event_id": "gd_hl_04_v2_e1",
+          "event_type": "call_started",
+          "timestamp": "2026-12-12T00:00:00+00:00",
+          "duration_ms": 0.0,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "synthetic": true,
+            "scenario": "broadband_speed"
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v2_e2",
+          "event_type": "speech_detected",
+          "timestamp": "2026-12-12T00:00:00.400000+00:00",
+          "duration_ms": 1450.0,
+          "provider": "silero-vad",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "vad_confidence": 0.96
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v2_e3",
+          "event_type": "stt_completed",
+          "timestamp": "2026-12-12T00:00:00.660000+00:00",
+          "duration_ms": 260.0,
+          "provider": "deepgram-nova-2-sim",
+          "input_text": null,
+          "output_text": "WiFi speed bahut slow chal rahi hai router restart kiya",
+          "metadata": {
+            "language": "hinglish",
+            "extracted_fields": {
+              "intent": "tech_support",
+              "issue": "slow_speed"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v2_e4",
+          "event_type": "llm_started",
+          "timestamp": "2026-12-12T00:00:00.710000+00:00",
+          "duration_ms": null,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "WiFi speed bahut slow chal rahi hai router restart kiya",
+          "output_text": null,
+          "metadata": {
+            "ttft_ms": 145.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v2_e5",
+          "event_type": "llm_completed",
+          "timestamp": "2026-12-12T00:00:01.330000+00:00",
+          "duration_ms": 620.0,
+          "provider": "gpt-4o-mini-sim",
+          "input_text": "WiFi speed bahut slow chal rahi hai router restart kiya",
+          "output_text": "[hinglish] Completed broadband_speed",
+          "metadata": {
+            "ttft_ms": 145.0,
+            "task_outcome": "ticket_created",
+            "conversation_state": "escalated",
+            "extracted_fields": {
+              "intent": "tech_support",
+              "issue": "slow_speed"
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v2_e6",
+          "event_type": "tts_started",
+          "timestamp": "2026-12-12T00:00:01.360000+00:00",
+          "duration_ms": null,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed broadband_speed",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v2_e7",
+          "event_type": "tts_completed",
+          "timestamp": "2026-12-12T00:00:01.720000+00:00",
+          "duration_ms": 360.0,
+          "provider": "cartesia-sonic-sim",
+          "input_text": "[hinglish] Completed broadband_speed",
+          "output_text": null,
+          "metadata": {
+            "ttfa_ms": 120.0
+          },
+          "status": "ok"
+        },
+        {
+          "event_id": "gd_hl_04_v2_e8",
+          "event_type": "call_ended",
+          "timestamp": "2026-12-12T00:00:02.220000+00:00",
+          "duration_ms": null,
+          "provider": "twilio-sip",
+          "input_text": null,
+          "output_text": null,
+          "metadata": {
+            "end_reason": "normal"
+          },
+          "status": "ok"
+        }
+      ],
+      "reference_transcript": "WiFi speed bahut slow chal rahi hai router restart kiya",
+      "expected_fields": {
+        "intent": "tech_support",
+        "issue": "slow_speed"
+      },
+      "required_fields": [
+        "intent",
+        "issue"
+      ],
+      "expected_outcome": "ticket_created",
+      "expected_state": "escalated",
+      "scenario": "broadband_speed",
+      "is_synthetic": true
+    }
+  }
+]
